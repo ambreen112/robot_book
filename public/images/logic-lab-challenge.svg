@@ -1,0 +1,9 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" fill="#F5F3FF"/>
+  <!-- Decision Diamond -->
+  <path d="M400 150L500 250L400 350L300 250L400 150Z" fill="#A78BFA" stroke="#7C3AED" stroke-width="8"/>
+  <rect x="300" y="450" width="80" height="80" rx="10" fill="#EF4444"/>
+  <rect x="420" y="450" width="80" height="80" rx="10" fill="#10B981"/>
+  <path d="M350 300V450M450 300V450" stroke="#7C3AED" stroke-width="4" stroke-dasharray="10 10"/>
+  <text x="375" y="260" fill="white" font-family="Arial" font-weight="bold" font-size="24">IF?</text>
+</svg>

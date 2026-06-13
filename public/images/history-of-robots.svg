@@ -1,0 +1,10 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" fill="#FFF7ED"/>
+  <!-- Gears -->
+  <circle cx="350" cy="250" r="80" stroke="#9A3412" stroke-width="15" stroke-dasharray="20 10"/>
+  <circle cx="350" cy="250" r="30" fill="#9A3412"/>
+  <circle cx="480" cy="350" r="60" stroke="#C2410C" stroke-width="12" stroke-dasharray="15 8"/>
+  <circle cx="480" cy="350" r="20" fill="#C2410C"/>
+  <!-- Old Key -->
+  <path d="M550 150C550 130 570 110 590 110C610 110 630 130 630 150C630 170 610 190 590 190M590 190V250M590 220H610" stroke="#9A3412" stroke-width="8" stroke-linecap="round"/>
+</svg>

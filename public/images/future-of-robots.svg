@@ -1,0 +1,10 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" fill="#FDF4FF"/>
+  <rect x="300" y="200" width="200" height="200" rx="100" fill="#D8B4FE"/>
+  <circle cx="360" cy="280" r="10" fill="white" />
+  <circle cx="440" cy="280" r="10" fill="white" />
+  <path d="M350 340Q400 380 450 340" stroke="white" stroke-width="5" stroke-linecap="round"/>
+  <path d="M400 100V200" stroke="#A855F7" stroke-width="10" stroke-linecap="round">
+    <animate attributeName="stroke" values="#A855F7;#3B82F6;#A855F7" dur="3s" repeatCount="indefinite" />
+  </path>
+</svg>

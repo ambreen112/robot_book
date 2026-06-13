@@ -1,0 +1,13 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" fill="#0C4A6E"/>
+  <!-- Bubbles -->
+  <circle cx="200" cy="400" r="10" stroke="white" stroke-width="2" opacity="0.3"/>
+  <circle cx="230" cy="350" r="15" stroke="white" stroke-width="2" opacity="0.3"/>
+  <circle cx="180" cy="320" r="8" stroke="white" stroke-width="2" opacity="0.3"/>
+  <!-- Robot Fish -->
+  <path d="M350 300C350 250 500 250 500 300C500 350 350 350 350 300Z" fill="#FACC15"/>
+  <path d="M500 300L550 270V330L500 300Z" fill="#EAB308"/>
+  <circle cx="380" cy="290" r="5" fill="#0F172A"/>
+  <!-- Sea Floor -->
+  <path d="M0 550Q200 500 400 550T800 550V600H0V550Z" fill="#713F12"/>
+</svg>

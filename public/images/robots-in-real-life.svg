@@ -1,0 +1,11 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" fill="#0F172A"/>
+  <circle cx="200" cy="200" r="100" fill="#E2E8F0"/>
+  <rect x="500" y="300" width="150" height="100" fill="#475569"/>
+  <path d="M575 300V250M575 250H650" stroke="#94A3B8" stroke-width="4"/>
+  <circle cx="400" cy="400" r="5" fill="white">
+    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="100" cy="100" r="2" fill="white" />
+  <circle cx="700" cy="50" r="3" fill="white" />
+</svg>
