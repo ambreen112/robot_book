@@ -1,0 +1,74 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="800" height="600" fill="#F0F9FF" rx="30"/>
+  
+  <!-- Grid Lines -->
+  <g stroke="#E0F2FE" stroke-width="2">
+    <line x1="100" y1="100" x2="100" y2="500"/>
+    <line x1="200" y1="100" x2="200" y2="500"/>
+    <line x1="300" y1="100" x2="300" y2="500"/>
+    <line x1="400" y1="100" x2="400" y2="500"/>
+    <line x1="500" y1="100" x2="500" y2="500"/>
+    <line x1="600" y1="100" x2="600" y2="500"/>
+    <line x1="700" y1="100" x2="700" y2="500"/>
+    
+    <line x1="100" y1="100" x2="700" y2="100"/>
+    <line x1="100" y1="200" x2="700" y2="200"/>
+    <line x1="100" y1="300" x2="700" y2="300"/>
+    <line x1="100" y1="400" x2="700" y2="400"/>
+    <line x1="100" y1="500" x2="700" y2="500"/>
+  </g>
+  
+  <!-- Coordinate Axis Labels -->
+  <text x="100" y="525" fill="#0284C7" font-family="monospace" font-size="14" font-weight="bold" text-anchor="middle">(0,0)</text>
+  <text x="300" y="525" fill="#0284C7" font-family="monospace" font-size="14" font-weight="bold" text-anchor="middle">(2,0)</text>
+  <text x="500" y="525" fill="#0284C7" font-family="monospace" font-size="14" font-weight="bold" text-anchor="middle">(4,0)</text>
+  <text x="700" y="525" fill="#0284C7" font-family="monospace" font-size="14" font-weight="bold" text-anchor="middle">(6,0)</text>
+  <text x="75" y="300" fill="#0284C7" font-family="monospace" font-size="14" font-weight="bold" text-anchor="end">(0,2)</text>
+  <text x="75" y="100" fill="#0284C7" font-family="monospace" font-size="14" font-weight="bold" text-anchor="end">(0,4)</text>
+
+  <!-- Navigation Vector Path -->
+  <path d="M100 500 H500 V300" fill="none" stroke="#0ea5e9" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 8"/>
+  
+  <!-- Angle Arc representing 90 degree turn -->
+  <path d="M500 460 A40 40 0 0 0 460 500" fill="none" stroke="#F59E0B" stroke-width="4"/>
+  <rect x="475" y="475" width="25" height="25" fill="none" stroke="#F59E0B" stroke-width="3"/>
+  <text x="450" y="450" fill="#D97706" font-family="sans-serif" font-weight="extrabold" font-size="16">90° Turn</text>
+
+  <!-- Origin Point -->
+  <circle cx="100" cy="500" r="12" fill="#0EA5E9" stroke="white" stroke-width="3"/>
+  <circle cx="100" cy="500" r="5" fill="white"/>
+
+  <!-- Destination Flag (Target Battery) -->
+  <g transform="translate(470, 240)">
+    <rect x="10" y="10" width="40" height="25" rx="5" fill="#10B981" stroke="#047857" stroke-width="3"/>
+    <rect x="50" y="17" width="5" height="11" rx="2" fill="#10B981" stroke="#047857" stroke-width="2"/>
+    <text x="30" y="27" fill="white" font-family="sans-serif" font-weight="black" font-size="12" text-anchor="middle">🔋</text>
+    <text x="30" y="55" fill="#047857" font-family="monospace" font-weight="bold" font-size="12" text-anchor="middle">Target(4,2)</text>
+  </g>
+
+  <!-- Robot Navigating -->
+  <g transform="translate(240, 440)">
+    <!-- Robot Body -->
+    <rect x="20" y="10" width="80" height="80" rx="20" fill="#38BDF8" stroke="#0284C7" stroke-width="4"/>
+    <rect x="35" y="25" width="50" height="30" rx="8" fill="#0F172A"/>
+    <!-- Face eyes -->
+    <circle cx="50" cy="40" r="6" fill="#38BDF8"/>
+    <circle cx="70" cy="40" r="6" fill="#38BDF8"/>
+    <!-- Compass/Direction indicator -->
+    <path d="M90 50 L110 50 M105 45 L115 50 L105 55 Z" fill="#E11D48" stroke="#E11D48" stroke-width="2"/>
+    <text x="60" y="105" fill="#0284C7" font-family="monospace" font-weight="bold" font-size="12" text-anchor="middle">Navigating...</text>
+  </g>
+
+  <!-- Math Formulas/Graph notations -->
+  <g transform="translate(540, 80)" opacity="0.85">
+    <rect width="220" height="130" rx="15" fill="white" stroke="#E0F2FE" stroke-width="3"/>
+    <text x="20" y="30" fill="#0369A1" font-family="monospace" font-size="14" font-weight="bold">Telemetry Formulas:</text>
+    <text x="20" y="60" fill="#334155" font-family="monospace" font-size="12">dx = x2 - x1 = 4</text>
+    <text x="20" y="80" fill="#334155" font-family="monospace" font-size="12">dy = y2 - y1 = 2</text>
+    <text x="20" y="110" fill="#0EA5E9" font-family="monospace" font-size="12" font-weight="bold">Distance = √20 ≈ 4.47</text>
+  </g>
+
+  <!-- Text Title -->
+  <text x="400" y="565" fill="#0369A1" font-family="sans-serif" font-size="32" font-weight="900" text-anchor="middle" letter-spacing="4">ROBOT MATH &amp; NAVIGATION</text>
+</svg>

@@ -6,15 +6,36 @@ interface QuizProps {
   question: string;
   options: string[];
   answer: string;
+  reward?: {
+    id: string;
+    name: string;
+    icon: string;
+  };
 }
 
-export default function Quiz({ question, options, answer }: QuizProps) {
+export default function Quiz({ question, options, answer, reward }: QuizProps) {
   const [selectedOption, setSelectedOption] = useState<string | null>(null);
   const [showResult, setShowResult] = useState(false);
 
   const handleSubmit = () => {
     if (selectedOption) {
       setShowResult(true);
+      if (selectedOption === answer && reward) {
+        unlockReward();
+      }
+    }
+  };
+
+  const unlockReward = () => {
+    const saved = localStorage.getItem("robot-parts");
+    const parts = saved ? JSON.parse(saved) : [];
+    
+    // Check if already unlocked
+    if (!parts.some((p: any) => p.id === reward?.id)) {
+      const newParts = [...parts, reward];
+      localStorage.setItem("robot-parts", JSON.stringify(newParts));
+      // Notify other components (RobotBuilder)
+      window.dispatchEvent(new Event("robot-part-unlocked"));
     }
   };
 
@@ -59,6 +80,15 @@ export default function Quiz({ question, options, answer }: QuizProps) {
             <div className="p-6 bg-green-100 rounded-xl">
               <span className="text-5xl mb-2 block">🌟</span>
               <h4 className="text-2xl font-bold text-green-700">Correct! Well done!</h4>
+              {reward && (
+                <div className="mt-4 p-4 bg-white rounded-2xl border-2 border-green-200 animate-bounce">
+                  <p className="text-sm font-bold text-green-800 uppercase tracking-widest mb-1">New Part Unlocked!</p>
+                  <div className="flex items-center justify-center gap-3">
+                    <span className="text-4xl">{reward.icon}</span>
+                    <span className="text-xl font-black text-slate-800">{reward.name}</span>
+                  </div>
+                </div>
+              )}
               <p className="text-green-600 mt-2 font-medium">You're becoming a robotics expert!</p>
             </div>
           ) : (

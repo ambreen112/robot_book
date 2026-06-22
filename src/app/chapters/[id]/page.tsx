@@ -28,6 +28,25 @@ export default async function ChapterPage({ params }: ChapterPageProps) {
   const nextChapter = chapters[currentIndex + 1];
   const prevChapter = chapters[currentIndex - 1];
 
+  const getSteamBadgeStyles = (category: string) => {
+    switch (category) {
+      case "Science":
+        return { badge: "bg-emerald-100 text-emerald-800 border-emerald-200", icon: "🔬" };
+      case "Technology":
+        return { badge: "bg-purple-100 text-purple-800 border-purple-200", icon: "💻" };
+      case "Engineering":
+        return { badge: "bg-amber-100 text-amber-800 border-amber-200", icon: "⚙️" };
+      case "Art":
+        return { badge: "bg-rose-100 text-rose-800 border-rose-200", icon: "🎨" };
+      case "Math":
+        return { badge: "bg-sky-100 text-sky-800 border-sky-200", icon: "📐" };
+      default:
+        return { badge: "bg-indigo-100 text-indigo-800 border-indigo-200", icon: "🤖" };
+    }
+  };
+
+  const steamInfo = getSteamBadgeStyles(chapter.steamCategory);
+
   return (
     <div className="max-w-3xl mx-auto">
       <Link
@@ -38,10 +57,16 @@ export default async function ChapterPage({ params }: ChapterPageProps) {
       </Link>
 
       <article className="bg-white rounded-3xl p-8 md:p-12 shadow-xl mb-12 border-b-8 border-indigo-100">
-        <span className="inline-block px-4 py-1 bg-indigo-100 text-indigo-700 rounded-full font-bold text-sm mb-4">
-          CHAPTER {currentIndex + 1}
-        </span>
-        <h1 className="text-4xl md:text-5xl font-extrabold text-slate-900 mb-8 tracking-tight">
+        <div className="flex flex-wrap items-center gap-2 mb-4">
+          <span className="inline-block px-4 py-1 bg-indigo-100 text-indigo-700 rounded-full font-bold text-xs uppercase tracking-wider">
+            CHAPTER {currentIndex + 1}
+          </span>
+          <span className={`inline-block px-3 py-1 rounded-full font-bold text-xs border flex items-center gap-1 ${steamInfo.badge}`}>
+            <span>{steamInfo.icon}</span>
+            <span>{chapter.steamCategory} Track</span>
+          </span>
+        </div>
+        <h1 className="text-3xl md:text-5xl font-extrabold text-slate-900 mb-8 tracking-tight">
           {chapter.title}
         </h1>
 
@@ -67,6 +92,7 @@ export default async function ChapterPage({ params }: ChapterPageProps) {
           question={chapter.quiz.question} 
           options={chapter.quiz.options} 
           answer={chapter.quiz.answer} 
+          reward={chapter.reward}
         />
       </article>
 

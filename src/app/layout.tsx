@@ -15,8 +15,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Robotics for Kids",
-  description: "Learn all about robots in a fun and interactive way!",
+  title: "STEAM Robotics Academy",
+  description: "Learn Science, Technology, Engineering, Art, and Math through robotics!",
 };
 
 export default function RootLayout({
@@ -26,11 +26,11 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${geistSans.variable} ${geistMono.variable}`}>
-      <body className="min-h-screen flex flex-col bg-sky-50 font-sans text-slate-900">
-        <header className="bg-orange-500 text-white p-4 shadow-md">
+      <body className="min-h-screen flex flex-col bg-slate-50 font-sans text-slate-900">
+        <header className="bg-indigo-600 text-white p-5 shadow-lg border-b border-indigo-500">
           <nav className="max-w-4xl mx-auto flex justify-between items-center">
-            <Link href="/" className="text-2xl font-bold hover:scale-105 transition-transform">
-              🤖 Robotics for Kids
+            <Link href="/" className="text-2xl font-black tracking-tight hover:scale-105 transition-transform flex items-center gap-2">
+              <span>🤖</span> STEAM Robotics Academy
             </Link>
           </nav>
         </header>
@@ -41,8 +41,8 @@ export default function RootLayout({
 
         <RobotTutor />
 
-        <footer className="bg-slate-800 text-slate-200 p-6 text-center">
-          <p>© 2026 Robotics for Kids - A Fun Learning Adventure!</p>
+        <footer className="bg-slate-900 text-slate-400 p-6 border-t border-slate-800 text-center text-xs">
+          <p>© 2026 STEAM Robotics Academy - A Science, Tech, Engineering, Art, and Math Learning Adventure!</p>
         </footer>
       </body>
     </html>

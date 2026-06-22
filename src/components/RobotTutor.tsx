@@ -14,15 +14,22 @@ export default function RobotTutor() {
 
     setIsLoading(true);
     setAnswer("");
+
+    // Get profile for personalization
+    const profileSaved = localStorage.getItem("robot-engineer-profile");
+    const profile = profileSaved ? JSON.parse(profileSaved) : null;
+
     try {
       const response = await fetch("/api/agent", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ 
-          color: "question", // We'll update the API to handle general questions
-          customPrompt: question 
+          color: "question", 
+          customPrompt: question,
+          profile // Pass profile to API
         }),
       });
+
       const data = await response.json();
       setAnswer(data.message);
     } catch (error) {
